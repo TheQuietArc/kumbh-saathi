@@ -9,7 +9,7 @@
 
 **Your 24x7 AI companion for Mahakumbh 2025, Prayagraj**
 
-[🌐 Live Demo](#) • [📹 Demo Video](#) • [🐛 Report Bug](#)
+[🌐 Live Demo](https://kumbh-saathi-ten.vercel.app) • [🐛 Report Bug](https://github.com/TheQuietArc/kumbh-saathi/issues)
 
 </div>
 
@@ -70,19 +70,19 @@ Pilgrims from across India speak different languages and face challenges finding
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/kumbh-saathi.git
+git clone https://github.com/TheQuietArc/kumbh-saathi.git
 cd kumbh-saathi
 
 # 2. Install dependencies
 npm install
 
-# 3. Add your API key in server.js (line 5)
-# const GROQ_API_KEY = 'gsk_your_key_here';
+# 3. Configure your Groq API key
+export GROQ_API_KEY="gsk_your_key_here"
 
 # 4. Start the server
-node server.js
+npm start
 
-# 5. Open index.html in browser (use Live Server in VS Code)
+# 5. Open http://localhost:3001 in your browser
 ```
 
 ---

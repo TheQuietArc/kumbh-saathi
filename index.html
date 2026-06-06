@@ -841,7 +841,7 @@
             oninput="autoResize(this)"></textarea>
           <button class="send-btn" id="sendBtn" onclick="sendMessage()">➤</button>
         </div>
-        <p class="input-hint">Powered by Claude AI • Speaks Hindi, English, Tamil, Telugu, Bengali & more</p>
+        <p class="input-hint">Powered by Groq Llama • Speaks Hindi, English, Tamil, Telugu, Bengali & more</p>
       </div>
     </div>
 
@@ -1107,7 +1107,7 @@ async function sendMessage() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-20250514',
+        model: 'llama-3.1-8b-instant',
         max_tokens: 1000,
         system: cfg.systemPrompt || langConfig.en.systemPrompt,
         messages: [{ role: 'user', content: text }]
